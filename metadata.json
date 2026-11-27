@@ -1,0 +1,6 @@
+{
+  "name": "LexiCount",
+  "description": "Comprehensive word counter and writing companion for academic essays and creative writing projects with real-time statistics and document export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

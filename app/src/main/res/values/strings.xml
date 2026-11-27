@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LexiCount</string>
+    <string name="nav_write">Write</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_insights">Insights</string>
+    <string name="untitled_document">Untitled Draft</string>
+    <string name="editor_placeholder">Begin writing or paste your academic essay, chapter, or creative draft here…</string>
+    <string name="empty_projects_title">Your Writing Studio Awaits</string>
+    <string name="empty_projects_subtitle">Start an academic essay, craft a creative story, or import a text document to track real-time word counts and readability.</string>
+    <string name="export_sheet_title">Export &amp; Documentation</string>
+    <string name="rules_sheet_title">Counting Rules &amp; Studio</string>
+    <string name="error_import_failed">Unable to read the selected file.</string>
+    <string name="error_export_failed">Unable to save the exported file.</string>
+    <string name="export_success">Document exported successfully.</string>
+    <string name="copied_to_clipboard">Copied to clipboard.</string>
+</resources>
